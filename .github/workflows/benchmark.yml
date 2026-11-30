@@ -21,7 +21,7 @@ jobs:
         java-version: 21
         distribution: temurin
     - uses: actions/checkout@v7.0.1
-    - uses: sbt/setup-sbt@v1.5.15
+    - uses: sbt/setup-sbt@v1.5.16
     - run: sbt
            --server
            -v
