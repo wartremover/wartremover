@@ -50,7 +50,7 @@ jobs:
       env:
         GH_TOKEN: ${{ github.token }}
     - uses: coursier/cache-action@v9.0.1
-    - uses: sbt/setup-sbt@v1.5.15
+    - uses: sbt/setup-sbt@v1.5.16
     - shell: bash
       env:
         JAVA_OPTS: "-Xmx4G -XX:ReservedCodeCacheSize=1024m"
