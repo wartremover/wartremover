@@ -506,7 +506,7 @@ lazy val sbtPlug: ProjectMatrix = projectMatrix
     pluginCrossBuild / sbtVersion := {
       scalaBinaryVersion.value match {
         case "2.12" =>
-          "1.13.1"
+          "1.13.2"
         case _ =>
           sbt2
       }
