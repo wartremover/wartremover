@@ -481,7 +481,7 @@ val scala2only = Seq(
   "PublicInference",
 )
 
-val scoverage = "org.scoverage" % "sbt-scoverage" % "2.4.4" % "runtime" // for scala-steward
+val scoverage = "org.scoverage" % "sbt-scoverage" % "2.4.5" % "runtime" // for scala-steward
 
 lazy val sbtPlug: ProjectMatrix = projectMatrix
   .in(file("sbt-plugin"))
