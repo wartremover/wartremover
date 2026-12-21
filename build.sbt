@@ -300,7 +300,7 @@ lazy val inspector = projectMatrix
       }
     ),
     libraryDependencies ++= Seq(
-      "org.scalameta" %% "munit" % "1.3.6" % Test,
+      "org.scalameta" %% "munit" % "1.3.7" % Test,
       "org.scala-sbt" %% "io" % "1.13.6" % Test,
       "io.get-coursier" %% "coursier" % "2.1.27" % Test,
       "io.github.argonaut-io" %% "argonaut" % "6.3.14",
