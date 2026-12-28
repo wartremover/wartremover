@@ -2,4 +2,4 @@ crossScalaVersions := Seq("2.12.21", "2.13.18", "3.3.9")
 
 wartremoverErrors ++= Warts.all
 
-libraryDependencies += "org.scala-lang.modules" %% "scala-xml" % "2.4.0"
+libraryDependencies += "org.scala-lang.modules" %% "scala-xml" % "2.5.0"
