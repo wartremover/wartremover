@@ -36,7 +36,7 @@ lazy val allScalaVersions = Seq(
   "3.9.1-RC1",
   "3.10.0",
   "3.10.1",
-  "3.10.2-RC3",
+  "3.10.2-RC4",
 )
 
 def Scala3forSbt2 = scala_version_from_sbt_version.ScalaVersionFromSbtVersion(sbt2)
