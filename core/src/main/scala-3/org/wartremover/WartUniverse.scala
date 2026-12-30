@@ -106,12 +106,11 @@ abstract class WartUniverse(onlyWarning: Boolean, logLevel: LogLevel) { self =>
     }
 
     def getSourceCode(t: Tree): Option[String] = try {
-      // avoid StringIndexOutOfBoundsException
-      // Don't use `def sourceCode: Option[String]`
-      // https://github.com/scala/scala3/issues/14785
-      // https://github.com/scala/scala3/blob/58b59a5f88508bb4b3/compiler/src/scala/quoted/runtime/impl/QuotesImpl.scala#L2791-L2793
-      t.pos.sourceFile.content.map { content =>
-        content.slice(t.pos.start, t.pos.end)
+      // `SourceFile#content` copies the whole file, use it only if `sourceCode` is not available
+      t.pos.sourceCode.orElse {
+        t.pos.sourceFile.content.map { content =>
+          content.slice(t.pos.start, t.pos.end)
+        }
       }
     } catch {
       case NonFatal(e) =>
