@@ -1,4 +1,4 @@
-scalaVersion := "3.7.4"
+scalaVersion := "3.9.0"
 
 scalacOptions += "-Werror"
 
