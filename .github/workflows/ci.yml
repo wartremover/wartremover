@@ -44,11 +44,7 @@ jobs:
         java-version: ${{matrix.java}}
         distribution: temurin
     - uses: actions/checkout@v7.0.1
-    - run: |
-        gh extension install github/gh-actions-lock
-        gh actions-lock --verify
-      env:
-        GH_TOKEN: ${{ github.token }}
+    - uses: github/gh-actions-lock@verify/v0.5.1
     - uses: coursier/cache-action@v9.0.1
     - uses: sbt/setup-sbt@v1.6.1
     - shell: bash
